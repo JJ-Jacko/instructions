@@ -47,6 +47,20 @@ from time import sleep
 
 sleep()
 ```
+#### Exceptions
+* `typing` lib
+```py
+from typing import Dict
+from typing import List
+```
+* `dataclasses` lib
+```py
+from dataclasses import dataclass
+```
+* `pathlib` lib
+```py
+from pathlib import Path
+```
 ### Import Module Order
 1. Builtin Module
 2. Third-part Module
