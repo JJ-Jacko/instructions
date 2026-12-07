@@ -61,6 +61,13 @@ from dataclasses import dataclass
 ```py
 from pathlib import Path
 ```
+* `datetime` lib `datetime` object fix
+```py
+from datetime import datetime as Datetime
+
+
+Datetime(2026, 1, 1)
+```
 ### Import Module Order
 1. Builtin Module
 2. Third-part Module
