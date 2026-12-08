@@ -30,3 +30,9 @@ Use `3.13` or `3.12` only when a required third-party library is not supported w
 ### Front-end
 * Runtime: `node`
 * Package Manager: `pnpm`
+
+## Few-Shot
+Filter `orders.csv` (with a `status` column) to keep only paid orders.
+```sh
+uv run python -c "import csv; print([row for row in csv.DictReader(open('orders.csv')) if row['status'] == 'paid'])"
+```
