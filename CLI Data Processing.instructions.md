@@ -1,0 +1,32 @@
+---
+description: >-
+    Use when you need to look up environment and project information or choose tools
+    for local CLI data processing.
+---
+
+# CLI Data Processing
+
+## Description
+### 1. Tool preference
+For local CLI data processing, prefer tools in this order:
+Python via `uv run python` > Node.js via `pnpm` > shell scripting (`pwsh`, `bash`, or `zsh`).
+
+### 2. Applicable tasks
+Apply this preference to tasks such as filtering, transforming, aggregating, or parsing
+text, JSON, CSV, logs, and batches of files.
+
+### 3. Libraries
+The standard library is sufficient for most tasks.
+For specialized tasks, use a well-established library when it is a better fit,
+such as `Pillow` for image processing or `httpx` for HTTP requests.
+
+## Environment
+### Python
+Prefer Python `3.14` by default.
+Use `3.13` or `3.12` only when a required third-party library is not supported with `3.14`.
+* Interpreters: `3.12`, `3.13`, `3.14`
+* Package Manager: `uv`
+
+### Front-end
+* Runtime: `node`
+* Package Manager: `pnpm`
