@@ -11,11 +11,22 @@ description: >-
 For local CLI data processing, prefer tools in this order:
 Python via `uv run python` > Node.js via `pnpm` > shell scripting (`pwsh`, `bash`, or `zsh`).
 
-### 2. Applicable tasks
+### 2. Command Format
+Command MUST start with `uv run python`.
+DONOT only start with `python`
+#### ✔️ Correct
+```sh
+uv run python -c "xxx"
+```
+#### ❌ Incorrect
+```sh
+python -c "xxx"
+```
+### 3. Applicable tasks
 Apply this preference to tasks such as filtering, transforming, aggregating, or parsing
 text, JSON, CSV, logs, and batches of files.
 
-### 3. Libraries
+### 4. Libraries
 The standard library is sufficient for most tasks.
 For specialized tasks, use a well-established library when it is a better fit,
 such as `Pillow` for image processing or `httpx` for HTTP requests.
