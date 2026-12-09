@@ -4,7 +4,7 @@ description: Use when the user let you write a git commit message.
 
 # Git Commit Guidelines
 
-## Description
+## 📋 Description
 ### Format
 ```
 <Type>(Scope)
@@ -30,7 +30,7 @@ description: Use when the user let you write a git commit message.
 The scope of this project(repository).
 For example `doc`, `cli`, `service` etc.
 
-## Few-Shot
+## 💡 Few-Shot
 ```
 doc(post.java.minecraft.key_class)
 ```

@@ -4,7 +4,7 @@ description: Use when the user let you implement a Python project requirement.
 
 # Python Project Guidelines
 
-## Environment
+## 🛠️ Environment
 Use `uv` to manage the environment and dependencies for every Python project.
 ### Sync
 Sync the project environment through following command
@@ -32,7 +32,7 @@ Run tests through following command.
 uv run python -m unittest
 ```
 
-## Coding Styles
+## 🎨 Coding Styles
 ### Import Name Space
 MUST using full name space when import builtin module or third-part module functions or members.
 #### ✔️ Correct
@@ -91,6 +91,6 @@ from jacko_py_template.types import UNSET
 from jacko_py_template.other import get_fields_setted
 ```
 
-## Writing
+## ✍️ Writing
 MUST use `pylance mcp server` first to check the symbol references
 instead of CLI and search tools before generating code avoiding omission.

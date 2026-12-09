@@ -6,11 +6,10 @@ description: >-
 
 # CLI Data Processing
 
-## Description
+## 📋 Description
 ### 1. Tool preference
 For local CLI data processing, prefer tools in this order:
 Python via `uv run python` > Node.js via `pnpm` > shell scripting (`pwsh`, `bash`, or `zsh`).
-
 ### 2. Command Calling Format
 Command MUST start with `uv run python`.
 DONOT only start with `python`
@@ -25,7 +24,6 @@ python -c "xxx"
 ### 3. Applicable tasks
 Apply this preference to tasks such as filtering, transforming, aggregating, or parsing
 text, JSON, CSV, logs, and batches of files.
-
 ### 4. Libraries
 The standard library is sufficient for most tasks.
 For specialized tasks, use a well-established library when it is a better fit,
@@ -50,7 +48,8 @@ data = {"status": "ok"}
 print(json.dumps(data))
 PY
 ```
-## Environment
+
+## 🛠️ Environment
 ### Python
 Prefer Python `3.14` by default.
 Use `3.13` or `3.12` only when a required third-party library is not supported with `3.14`.
@@ -61,7 +60,7 @@ Use `3.13` or `3.12` only when a required third-party library is not supported w
 * Runtime: `node`
 * Package Manager: `pnpm`
 
-## Few-Shot
+## 💡 Few-Shot
 Filter `orders.csv` (with a `status` column) to keep only paid orders.
 ### Windows Powershell
 ```pwsh
