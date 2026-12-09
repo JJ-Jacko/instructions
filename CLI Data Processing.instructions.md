@@ -30,7 +30,26 @@ text, JSON, CSV, logs, and batches of files.
 The standard library is sufficient for most tasks.
 For specialized tasks, use a well-established library when it is a better fit,
 such as `Pillow` for image processing or `httpx` for HTTP requests.
+### 5. Multi-line Script Format
+Use the syntax for your shell to pipe a multi-line script to `uv run python -`.
+#### Windows PowerShell
+```pwsh
+@'
+import json
 
+data = {"status": "ok"}
+print(json.dumps(data))
+'@ | uv run python -
+```
+#### Linux Shell
+```sh
+uv run python - <<'PY'
+import json
+
+data = {"status": "ok"}
+print(json.dumps(data))
+PY
+```
 ## Environment
 ### Python
 Prefer Python `3.14` by default.
@@ -44,6 +63,29 @@ Use `3.13` or `3.12` only when a required third-party library is not supported w
 
 ## Few-Shot
 Filter `orders.csv` (with a `status` column) to keep only paid orders.
+### Windows Powershell
+```pwsh
+@'
+import csv
+
+table = [
+    row
+    for row in csv.DictReader(open('orders.csv'))
+    if row['status'] == 'paid'
+] 
+print(table)
+'@ | uv run --python 3.14 python -
+```
+### Linux Shell
 ```sh
-uv run python -c "import csv; print([row for row in csv.DictReader(open('orders.csv')) if row['status'] == 'paid'])"
+uv run --python 3.14 python - <<'PY'
+import csv
+
+table = [
+    row
+    for row in csv.DictReader(open('orders.csv'))
+    if row['status'] == 'paid'
+]
+print(table)
+PY
 ```
