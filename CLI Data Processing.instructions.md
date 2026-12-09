@@ -11,7 +11,7 @@ description: >-
 For local CLI data processing, prefer tools in this order:
 Python via `uv run python` > Node.js via `pnpm` > shell scripting (`pwsh`, `bash`, or `zsh`).
 
-### 2. Command Format
+### 2. Command Calling Format
 Command MUST start with `uv run python`.
 DONOT only start with `python`
 #### ✔️ Correct
