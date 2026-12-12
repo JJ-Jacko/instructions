@@ -1,5 +1,7 @@
 ---
-description: Use when the user let you implement a Python project requirement.
+description: >-
+    Use when the user let you implement a Python project requirement
+    or you generate temporary Python script for CLI Data Processing.
 ---
 
 # Python Project Guidelines
