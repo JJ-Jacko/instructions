@@ -24,11 +24,13 @@ python -c "xxx"
 ### 3. Applicable tasks
 Apply this preference to tasks such as filtering, transforming, aggregating, or parsing
 text, JSON, CSV, logs, and batches of files.
-### 4. Libraries
+### 4. Python Script writing guidelines
+Refer to instructions `Python Project Guidelines.instructions`
+### 5. Libraries
 The standard library is sufficient for most tasks.
 For specialized tasks, use a well-established library when it is a better fit,
 such as `Pillow` for image processing or `httpx` for HTTP requests.
-### 5. Multi-line Script Format
+### 6. Multi-line Script Format
 Use the syntax for your shell to pipe a multi-line script to `uv run python -`.
 #### Windows PowerShell
 ```pwsh
