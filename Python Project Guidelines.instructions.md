@@ -93,6 +93,16 @@ from jacko_py_template.types import UNSET
 from jacko_py_template.other import get_fields_setted
 ```
 
+## ✍️ Writing Styles
+### Use Linux path style instead of Windows path style when using Pathlib
+#### ✔️ Correct
+```py
+file = Path("DIR_1/file.txt")
+```
+#### ❌ Incorrect
+```py
+file = Path("DIR_1\\file.txt")
+```
 ## 🔍 Checking
 MUST use `pylance mcp server` first to check the symbol references
 instead of CLI and search tools before generating code avoiding omission.
