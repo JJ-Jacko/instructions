@@ -34,7 +34,7 @@ Run tests through following command.
 uv run python -m unittest
 ```
 
-## 🎨 Coding Styles
+## 🎨 Format Styles
 ### Import Name Space
 MUST using full name space when import builtin module or third-part module functions or members.
 #### ✔️ Correct
