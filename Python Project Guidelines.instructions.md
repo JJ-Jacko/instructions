@@ -103,6 +103,11 @@ file = Path("DIR_1/file.txt")
 ```py
 file = Path("DIR_1\\file.txt")
 ```
+
+## 📝 Documentation
+If you're unsure about an API or a requested feature, check the official documentation online.
+* Python Official Document: `https://docs.python.org/3.14/library/index`
+
 ## 🔍 Checking
 MUST use `pylance mcp server` first to check the symbol references
 instead of CLI and search tools before generating code avoiding omission.
