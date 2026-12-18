@@ -63,12 +63,14 @@ from dataclasses import dataclass
 ```py
 from pathlib import Path
 ```
-* `datetime` lib `datetime` object fix
+* `datetime` lib `datetime`, `timedelta` object fix
 ```py
 from datetime import datetime as Datetime
+from datetime import timedelta as Timedelta
 
 
 Datetime(2026, 1, 1)
+Timedelta(seconds=30)
 ```
 ### Import Module Order
 1. Builtin Module
